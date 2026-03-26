@@ -327,10 +327,8 @@ const Index = () => {
       {/* Mobile Navigation */}
       <MobileNavigation activeTab={activeTab} onTabChange={setActiveTab} />
 
-      {/* Mobile Footer Popup - Hidden on Desktop */}
-      <div className="md:hidden">
-        <MobileFooterPopup />
-      </div>
+      {/* Mobile Footer Popup */}
+      <MobileFooterPopup />
 
       {/* Desktop Footer */}
       <div className="hidden md:block">
