@@ -121,7 +121,7 @@ const Index = () => {
               {user && profile ? (
                 <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
                   <span className="text-sm font-medium text-gray-700 hidden sm:inline">
-                    Welcome, {profile.fullName.split(' ')[0]}
+                    Welcome, {profile.full_name.split(' ')[0]}
                   </span>
                    <Button
                     variant="outline"

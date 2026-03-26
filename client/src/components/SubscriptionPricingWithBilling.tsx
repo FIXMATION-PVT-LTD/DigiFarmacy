@@ -11,7 +11,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '@/components/auth/useAuth';
 import useGooglePlayBilling from '@/hooks/useGooglePlayBilling';
 import { Capacitor } from '@capacitor/core';
-import { Alert, AlertDescription } from '@/components/ui/card';
+import { AlertCircle } from 'lucide-react';
 import { toast } from 'sonner';
 
 const SubscriptionPricingWithBilling: React.FC = () => {

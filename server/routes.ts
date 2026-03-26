@@ -8,6 +8,8 @@ import subscriptionRoutes from "./routes/subscriptions";
 import checkoutRoutes from "./routes/checkout";
 import emailVerificationRoutes from "./routes/email-verification";
 import webhookRoutes from "./routes/webhook";
+import inventoryRoutes from "./routes/inventory";
+import pharmacyNetworkRoutes from "./routes/pharmacy-network";
 import passport from "passport";
 import bcrypt from "bcrypt";
 import { generateVerificationToken, getTokenExpiration, buildVerificationLink, sendVerificationEmail } from "./services/email";
@@ -590,6 +592,12 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
   // Subscription routes for Google Play integration
   app.use("/api/subscriptions", subscriptionRoutes);
+
+  // Inventory management routes for batch scanning and daily tracking
+  app.use("/api/inventory", inventoryRoutes);
+
+  // Pharmacy network routes for stock visibility and search
+  app.use("/api/pharmacy-network", pharmacyNetworkRoutes);
 
   // Webhook routes for Google Play real-time events
   app.use("/api/webhooks", webhookRoutes);
