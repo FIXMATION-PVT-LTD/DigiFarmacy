@@ -242,7 +242,7 @@ export const EnhancedPrescriptionUpload: React.FC = () => {
             <Button
               onClick={takePhoto}
               variant="outline"
-              className="flex-1 border-2 border-green-300 bg-green-50 text-green-700 hover:bg-green-100 font-semibold text-xs md:text-base py-2 md:py-2.5"
+              className="flex-1 border-2 border-green-500 bg-green-500 text-white hover:bg-green-600 font-semibold text-xs md:text-base py-2 md:py-2.5"
             >
               <Camera className="h-3 w-3 md:h-4 md:w-4 mr-1 md:mr-2" />
               <span className="hidden md:inline">Take Photo</span>

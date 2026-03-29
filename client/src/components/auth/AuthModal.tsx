@@ -500,7 +500,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                 </Label>
               </div>
 
-              <Button type="submit" className="w-full bg-green-500 hover:bg-green-600 text-white" disabled={loading || !pdpaConsent}>
+              <Button type="submit" className="w-full bg-green-600 hover:bg-green-700 text-white" disabled={loading || !pdpaConsent}>
                 {loading ? 'Creating Account...' : 'Create Account'}
               </Button>
             </form>
